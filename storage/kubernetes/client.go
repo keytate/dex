@@ -384,6 +384,7 @@ func defaultTLSConfig() *tls.Config {
 		PreferServerCipherSuites: true,
 		// Only use curves which have constant-time implementations
 		CurvePreferences: []tls.CurveID{
+			tls.SecP256r1MLKEM768,
 			tls.CurveP256,
 		},
 	}
